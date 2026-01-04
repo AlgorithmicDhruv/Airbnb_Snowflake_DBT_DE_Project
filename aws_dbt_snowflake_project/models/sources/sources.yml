@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: staging
+    database: AIRBNB
+    schema: staging 
+    tables:
+      - name: listings    # Use lowercase here for easy referencing
+        identifier: LISTINGS # Snowflake's actual table name
+      - name: hosts
+        identifier: HOSTS
+      - name: bookings
+        identifier: BOOKINGS
