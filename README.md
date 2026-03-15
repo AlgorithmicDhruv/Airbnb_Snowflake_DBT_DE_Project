@@ -11,8 +11,6 @@ The pipeline follows industry best practices such as:
 * Modular transformations with dbt
 * Cloud-native data warehousing with Snowflake
 
-**Tech Stack:** Snowflake · dbt · AWS (S3) · Python · Git
-
 ---
 
 ## 🏗️ Architecture
@@ -130,6 +128,7 @@ Airbnb_Snowflake_DBT_DE_Project/
 git clone <repository-url>
 cd Airbnb_Snowflake_DBT_DE_Project
 python -m venv .venv
+
 source .venv/bin/activate   # Linux/Mac
 pip install -e .
 ```
@@ -216,11 +215,3 @@ dbt lineage provides full source-to-consumption visibility.
 * PII masking and governance
 
 ---
-
-## 👤 Author
-
-**Project:** Airbnb Data Engineering Pipeline 
-**Focus:** Cloud & Analytics Engineering
-
----
-
